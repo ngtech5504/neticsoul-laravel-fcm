@@ -1,0 +1,32 @@
+{
+    "name": "neticsoul/laravel-fcm",
+    "description": "Reusable Laravel package for Firebase Cloud Messaging (FCM) with HTTP v1 API support",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "NeticSoul",
+            "email": "info@neticsoul.com"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "guzzlehttp/guzzle": "^7.0",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "google/auth": "^1.35"
+    },
+    "autoload": {
+        "psr-4": {
+            "NeticSoul\\LaravelFcm\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "NeticSoul\\LaravelFcm\\Providers\\FcmServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
